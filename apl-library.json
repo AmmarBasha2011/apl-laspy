@@ -1,20 +1,20 @@
 {
-  "name": "laspy",
-  "package": "laspy",
-  "version": "1.0.0",
-  "title": "مكتبة laspy — مكتبة laspy للغة APL للغة APL",
-  "description": "مكتبة laspy للغة APL. كلمات عربية للغة APL تلف حزمة laspy.",
-  "entry": "laspy_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "laspy"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "laspy"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-laspy"
+ "name": "laspy",
+ "package": "laspy",
+ "version": "1.0.0",
+ "title": "مكتبة laspy للغة APL",
+ "description": "مكتبة laspy للغة APL. كلمات عربية للغة APL تلف حزمة laspy.",
+ "entry": "laspy_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "laspy"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "laspy"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-laspy"
 }
