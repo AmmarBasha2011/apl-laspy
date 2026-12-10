@@ -3,7 +3,7 @@
  "package": "laspy",
  "version": "1.0.0",
  "title": "مكتبة laspy للغة APL",
- "description": "مكتبة laspy للغة APL. كلمات عربية للغة APL تلف حزمة laspy.",
+ "description": "قراءة سحابات النقاط الليزرية LAS وكتابتها بأسماء عربية: صيغ النقاط وتعبئتها.",
  "entry": "laspy_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
